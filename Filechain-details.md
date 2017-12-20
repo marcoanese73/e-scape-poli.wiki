@@ -1,6 +1,6 @@
 **INTRODUZIONE**
 
-Con il progetto Filechain, si vogliono simulare le dinamiche della blockchain, componente fondamentale della valuta bitcoin e delle altre [cryptocurrencies](https://www.youtube.com/watch?v=bBC-nXj3Ng4). Inoltre, si vuole dare vita a un sistema di gestione e trasferimento dei file alternativo, basato sulla decentralizzazione dell'informazione.
+Con il [progetto](https://github.com/anesemarco/e-scape-poli/projects/1) Filechain, si vogliono simulare le dinamiche della blockchain, componente fondamentale della valuta bitcoin e delle altre [cryptocurrencies](https://www.youtube.com/watch?v=bBC-nXj3Ng4). Inoltre, si vuole dare vita a un sistema di gestione e trasferimento dei file alternativo, basato sulla decentralizzazione dell'informazione.
 
 Una [blockchain](https://it.wikipedia.org/wiki/Blockchain) è "una lista in continua crescita di record, chiamati _blocks_, che sono collegati tra loro e resi sicuri medianti l'uso della crittografia". Per semplicità, come primo approccio alla simulazione, si è scelto di mettere in secondo piano il ruolo della crittografia.
 
