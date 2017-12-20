@@ -22,7 +22,7 @@ All'interno di ogni nodo il programma crea i seguenti file:
 * status.bin
 * ledger.ldg
 
-**_filechain.c_**, come già accennato, contiene il sorgente che permetterà di eseguire la simulazione vera e propria.
-**_status.bin_** è un file binario di status (contiene informazioni relative allo stato del nodo in cui si trova - _on_ / _off_ / _ready_ / _working_...). **_ledger.ldg_** è un file di testo che ha il ruolo di registro, dove tenere traccia di tutte le operazioni che vengono eseguite da **_filechain.c_**.
+**_filechain.c_**, come già accennato, conterrà il sorgente che permetterà di eseguire la simulazione vera e propria.
+**_status.bin_** è un file binario di status (conterrà informazioni relative allo stato del nodo in cui si trova - _on_ / _off_ / _ready_ / _working_...). **_ledger.ldg_** è un file di testo che avrà il ruolo di registro, dove tenere traccia di tutte le operazioni che vengono eseguite da **_filechain.c_**.
 
 Seguiranno maggiori informazioni...
